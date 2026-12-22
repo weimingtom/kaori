@@ -2,17 +2,17 @@
 [WIP] KopiLua (Kuuko / KuukoBack / Kurumi) typescript port, by DeepSeek V4.1 Flash
 
 ## How to run
-* node --version
-* v24.15.0
-* npm --version
-* 11.12.1
+* node --version   
+v24.15.0   
+* npm --version   
+11.12.1   
 * npm install
 * npm run build
 * npm test
-* node tools/run-lua.cjs
-* return 1, 2
-* return "hello"
-* print(1)
+* node tools/run-lua.cjs   
+return 1, 2   
+return "hello"   
+print(1)   
 
 # kurumi Lua 5.1 — TypeScript port
 
